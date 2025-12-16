@@ -12,5 +12,5 @@ spec:
   template: 
     spec:
       containers:
-      - image: quay.io/redhat-tssc/task-runner:1.8
+      - image: quay.io/tsscui/nodejs-evurreld:github-33acb28326e04814d81606604adcad1d0d3b9031
         name: container-image  
